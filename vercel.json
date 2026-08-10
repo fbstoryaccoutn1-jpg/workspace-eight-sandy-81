@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://k.flurzes.online?utm_source=Veer&utm_medium=Safdar",
+      "permanent": true
+    }
+  ]
+}
