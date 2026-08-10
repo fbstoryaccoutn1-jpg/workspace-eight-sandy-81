@@ -2,8 +2,8 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://k.flurzes.online/?utm_source=Veer&utm_medium=Safdar",
-      "permanent": true
+      "destination": "https://wordpress-1504318-6088616cristns.flurzes.online/",
+      "permanent": false
     }
   ]
 }
